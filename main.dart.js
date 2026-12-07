@@ -11617,7 +11617,7 @@ return A.e(A.c0(null,null,!0,null,new A.aqb(n),a,null,!0,t.y),$async$a0j)
 case 3:if(c===!0){p=window
 p.toString
 o=B.b.j("https://pf.kakao.com/_slxjSX/chat")
-B.f1.og(p,o.length===0?"https://jckim321.github.io/apdi/guides/talk.html":o,"_blank")}case 1:return A.p(q,r)}})
+B.f1.og(p,o.length===0?"https://app.apdi.kr/guides/talk.html":o,"_blank")}case 1:return A.p(q,r)}})
 return A.q($async$a0j,r)},
 aqb:function aqb(a){this.a=a},
 aq9:function aq9(a){this.a=a},
@@ -12826,7 +12826,7 @@ if(q!=null){r.$1("https://drive.google.com/thumbnail?id="+q+"&sz=w800")
 r.$1("https://lh3.googleusercontent.com/d/"+q+"=s800")
 r.$1("https://drive.google.com/uc?export=view&id="+q)}r.$1(o)
 return p},
-a18(a,b,c){var s=A.jy("https://jckim321.github.io/apdi/"),r=A.A(t.N,t.z)
+a18(a,b,c){var s=A.jy("https://app.apdi.kr/"),r=A.A(t.N,t.z)
 r.k(0,"certId",c)
 r.k(0,"diver",b)
 if(a.length!==0)r.k(0,"cert",a)
@@ -24368,9 +24368,9 @@ _.c=c
 _.d=d
 _.e=e},
 bcp:function bcp(a){this.a=a},
-c09(a){switch(a.a){case 0:return"https://jckim321.github.io/apdi/guides/student.html"
-case 1:return"https://jckim321.github.io/apdi/guides/instructor.html"
-case 2:return"https://jckim321.github.io/apdi/guides/hq.html"}},
+c09(a){switch(a.a){case 0:return"https://app.apdi.kr/guides/student.html"
+case 1:return"https://app.apdi.kr/guides/instructor.html"
+case 2:return"https://app.apdi.kr/guides/hq.html"}},
 aWZ(){var s=0,r=A.r(t.y),q,p,o,n
 var $async$aWZ=A.n(function(a,b){if(a===1)return A.o(b,r)
 for(;;)switch(s){case 0:o=A
@@ -72292,7 +72292,7 @@ $1(a){var s=this.a
 if((s.a.a&30)===0)s.eg(0,null)},
 $S:86}
 A.Ln.prototype={
-aKK(){window.location.href="https://jckim321.github.io/apdi/"},
+aKK(){window.location.href="https://app.apdi.kr/"},
 M(a){var s=this,r=null,q=A.a1P(A.rG("assets/apdi_logo_circle.png",B.O,new A.atA(),B.aY,72,72)),p=A.c(A.k("APDI \uc790\uaca9 \uc9c4\uc704 \ud655\uc778","APDI Certificate Verification"),r,r,r,r,B.aoS,B.ax,r,r),o=A.c(A.k("\uc774 \ub514\uc9c0\ud138 C-Card\ub294 APDI \ud611\ud68c\ubcf8\ubd80 \uc804\uc0b0\ub9dd\uc5d0 \ub4f1\ub85d\ub41c \uacf5\uc2dd \uc790\uaca9\uc785\ub2c8\ub2e4.","This digital C-Card is officially registered on the APDI network."),r,r,r,r,B.MV,B.ax,r,r),n=A.C(14),m=A.ax(A.a1(89,B.k.n()>>>16&255,B.k.n()>>>8&255,B.k.n()&255),1),l=s.a2X(A.k("\uc131\uba85","Name"),s.c),k=A.k("\uc790\uaca9","Certification"),j=s.d,i=t.p
 n=A.V(r,A.S(A.a([l,B.I,s.a2Y(k,j.length===0?"\u2014":j,!0),B.I,s.a2X(A.k("\uc790\uaca9\ubc88\ud638","License No."),s.e),B.I,B.aw6],i),B.t,B.d,B.f),B.j,r,r,new A.a4(B.n,r,m,n,r,r,B.r),r,r,r,r,B.cF,r,r,1/0)
 m=A.a1(31,B.k.n()>>>16&255,B.k.n()>>>8&255,B.k.n()&255)
