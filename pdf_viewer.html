@@ -14,7 +14,7 @@
     body.standalone #chrome { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
     #bookTitle { font-size: 15px; font-weight: 700; color: #fff; }
     #bookMeta { font-size: 11px; color: #94a3b8; margin-top: 2px; }
-    #closeBtn, #downloadBtn {
+    #closeBtn {
       background: #00FFC2; color: #0F172A; padding: 8px 12px; flex-shrink: 0;
     }
     #bar {
@@ -77,7 +77,6 @@
     <input id="pageJump" type="number" min="1" inputmode="numeric" title="Page" placeholder="Pg" />
     <button id="goPage" type="button">Go</button>
     <button id="zoomIn" type="button" title="Zoom in">+</button>
-    <button id="downloadBtn" type="button">Save</button>
     <button id="next" type="button">Next</button>
   </div>
   <div id="stage">
@@ -139,7 +138,6 @@
     document.getElementById('prev').textContent = L('이전', 'Prev');
     document.getElementById('next').textContent = L('다음', 'Next');
     document.getElementById('goPage').textContent = L('이동', 'Go');
-    document.getElementById('downloadBtn').textContent = L('저장', 'Save');
     document.getElementById('zoomOut').title = L('축소', 'Zoom out');
     document.getElementById('zoomIn').title = L('확대', 'Zoom in');
     document.getElementById('pageJump').placeholder = L('쪽', 'Pg');
@@ -167,17 +165,6 @@
       }
       location.replace(appUrl);
     }
-    function downloadPdf() {
-      if (!file) return;
-      const a = document.createElement('a');
-      a.href = file;
-      a.download = (bookTitle || 'APDI-manual').replace(/[\\/:*?"<>|]/g, '_') + '.pdf';
-      a.target = '_blank';
-      a.rel = 'noopener';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-    }
     if (standalone) {
       document.body.classList.add('standalone');
       document.title = bookTitle;
@@ -187,7 +174,6 @@
     }
     document.getElementById('closeBtn').onclick = leaveReader;
     document.getElementById('backBtn').onclick = leaveReader;
-    document.getElementById('downloadBtn').onclick = downloadPdf;
     const canvas = document.getElementById('pdfCanvas');
     const status = document.getElementById('status');
     const prev = document.getElementById('prev');
