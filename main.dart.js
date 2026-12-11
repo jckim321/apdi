@@ -10379,17 +10379,17 @@ r=s.length!==0?s:p.toUpperCase()
 q=t.N
 return A.a6(["instructorName",p,"instructorEnglishName",r],q,q)},
 a1F(a,b,c,d){return A.a6(["instructorId",c,"orgId",A.aZ(d),"buyerRole",a,"track",new A.atB(b,c).$0()],t.N,t.z)},
-atC(a,b,c,d,e,f,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6){var s=0,r=A.t(t.N),q,p,o,n,m,l,k,j,i,h,g
-var $async$atC=A.n(function(b7,b8){if(b7===1)return A.p(b8,r)
+atC(a,b,c,d,e,f,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7){var s=0,r=A.t(t.N),q,p,o,n,m,l,k,j,i,h,g
+var $async$atC=A.n(function(b8,b9){if(b8===1)return A.p(b9,r)
 for(;;)switch(s){case 0:i=t.N
 h=t.z
 g=A.B(i,h)
-g.k(0,"title",b5)
+g.k(0,"title",b6)
 g.k(0,"category",a0)
 g.k(0,"certType",a1)
-g.v(0,b0)
-p=A.a1F(f,a0,a2,a4)
-o=b0.h(0,"role")
+g.v(0,b1)
+p=A.a1F(f,a0,a2,a5)
+o=b1.h(0,"role")
 n=B.b.j(J.d(o==null?"":o))
 o=$.j
 m=(o==null?$.j=$.I():o).C("[DEFAULT]")
@@ -10398,68 +10398,69 @@ o=A.Q(new A.H(m)).H("sales_ledger")
 l=A.f8(p,i,h)
 l.k(0,"buyerKey",d)
 l.k(0,"buyerName",e)
-l.k(0,"title",b5)
+l.k(0,"title",b6)
 l.k(0,"category",a0)
 l.k(0,"certType",a1)
 l.k(0,"amount",c)
-l.k(0,"paymentType",a8)
-l.k(0,"paymentChannel",a5)
-k=B.b.j(a7)
+l.k(0,"paymentType",a9)
+l.k(0,"paymentChannel",a6)
+k=B.b.j(a8)
 if(k.length!==0)l.k(0,"paymentMethod",k)
-l.k(0,"itemKind",a3)
+l.k(0,"itemKind",a4)
 if(n.length!==0)l.k(0,"role",n)
 i=A.f8(g,i,h)
-i.k(0,"itemKind",a3)
+i.k(0,"itemKind",a4)
 l.k(0,"salesGroup",A.bRV(i))
-i=B.b.j(b1)
-if(i.length!==0)l.k(0,"shippingReceiverName",i)
 i=B.b.j(b2)
+if(i.length!==0)l.k(0,"shippingReceiverName",i)
+i=B.b.j(b3)
 if(i.length!==0)l.k(0,"shippingReceiverPhone",i)
-i=B.b.j(a9)
+i=B.b.j(b0)
 if(i.length!==0)l.k(0,"shippingPostalCode",i)
 i=B.b.j(a)
 if(i.length!==0)l.k(0,"shippingAddress1",i)
 i=B.b.j(b)
 if(i.length!==0)l.k(0,"shippingAddress2",i)
-i=B.b.j(b4)
+i=B.b.j(b5)
 if(i.length!==0)l.k(0,"shippingNote",i)
-l.k(0,"shippingFee",b3)
-l.k(0,"totalPaid",b6)
-i=B.b.j(a6)
+l.k(0,"shippingFee",b4)
+l.k(0,"totalPaid",b7)
+i=B.b.j(a7)
 if(i.length!==0)l.k(0,"paymentId",i)
+l.k(0,"isTestPayment",!0)
 i=$.bg().am()
 l.k(0,"purchasedAt",new A.aN(i,i))
 s=3
 return A.e(o.M(0,l),$async$atC)
-case 3:j=b8
+case 3:j=b9
 q=j.gS(j)
 s=1
 break
 case 1:return A.q(q,r)}})
 return A.r($async$atC,r)},
-atD(a,b,c,d,e,f,g){return A.cam(a,b,c,d,e,f,g)},
-cam(a2,a3,a4,a5,a6,a7,a8){var s=0,r=A.t(t.u),q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1
-var $async$atD=A.n(function(a9,b0){if(a9===1)return A.p(b0,r)
+atD(a,b,c,d,e,f,g,h){return A.cam(a,b,c,!0,e,f,g,h)},
+cam(a2,a3,a4,a5,a6,a7,a8,a9){var s=0,r=A.t(t.u),q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1
+var $async$atD=A.n(function(b0,b1){if(b0===1)return A.p(b1,r)
 for(;;)switch(s){case 0:a={}
 a0=$.j
 a1=(a0==null?$.j=$.I():a0).C("[DEFAULT]")
 a0=$.T()
 A.D(a1,a0,!0)
-p=A.Q(new A.H(a1)).H("student_library").a8(a6)
-o="store_"+a6
+p=A.Q(new A.H(a1)).H("student_library").a8(a7)
+o="store_"+a7
 n=$.j
 a1=(n==null?$.j=$.I():n).C("[DEFAULT]")
 A.D(a1,a0,!0)
 m=A.Q(new A.H(a1)).H("sales_ledger").a8(o)
-l=B.b.j(a8)
+l=B.b.j(a9)
 l=l.length!==0?l:o
-n=a5.h(0,"title")
+n=a6.h(0,"title")
 k=n==null?null:J.d(n)
 if(k==null)k=""
-n=a5.h(0,"category")
+n=a6.h(0,"category")
 j=n==null?null:J.d(n)
 if(j==null)j=""
-n=a5.h(0,"certType")
+n=a6.h(0,"certType")
 i=n==null?null:J.d(n)
 if(i==null)i=""
 n=t.N
@@ -10468,33 +10469,34 @@ g=A.B(n,h)
 g.k(0,"title",k)
 g.k(0,"category",j)
 g.k(0,"certType",i)
-g.v(0,a5)
+g.v(0,a6)
 f=A.jw(g)?"merch":"manual"
-e=A.a1F(a3,j,a4,a7)
-d=a5.h(0,"role")
+e=A.a1F(a3,j,a4,a8)
+d=a6.h(0,"role")
 c=B.b.j(J.d(d==null?"":d))
 d=A.f8(e,n,h)
 d.k(0,"paymentId",l)
-d.k(0,"libraryDocId",a6)
-b=a5.h(0,"studentKey")
+d.k(0,"libraryDocId",a7)
+b=a6.h(0,"studentKey")
 b=b==null?null:J.d(b)
-d.k(0,"buyerKey",b==null?a6:b)
-b=a5.h(0,"studentName")
+d.k(0,"buyerKey",b==null?a7:b)
+b=a6.h(0,"studentName")
 b=b==null?null:J.d(b)
 d.k(0,"buyerName",b==null?"":b)
 d.k(0,"title",k)
 d.k(0,"category",j)
 d.k(0,"certType",i)
 d.k(0,"amount",a2)
-b=a5.h(0,"paymentType")
+b=a6.h(0,"paymentType")
 d.k(0,"paymentType",J.d(b==null?"SIMULATED":b))
-b=a5.h(0,"paymentChannel")
+b=a6.h(0,"paymentChannel")
 d.k(0,"paymentChannel",J.d(b==null?"IN_APP":b))
 d.k(0,"itemKind",f)
 if(c.length!==0)d.k(0,"role",c)
 n=A.f8(g,n,h)
 n.k(0,"itemKind",f)
 d.k(0,"salesGroup",A.bRV(n))
+d.k(0,"isTestPayment",!0)
 n=$.bg().am()
 d.k(0,"purchasedAt",new A.aN(n,n))
 a.a=null
@@ -10502,7 +10504,7 @@ n=$.j
 a1=(n==null?$.j=$.I():n).C("[DEFAULT]")
 A.D(a1,a0,!0)
 s=3
-return A.e(A.Q(new A.H(a1)).nd(new A.atE(a,m,p,a5,d,o),t.a),$async$atD)
+return A.e(A.Q(new A.H(a1)).nd(new A.atE(a,m,p,a6,d,o),t.a),$async$atD)
 case 3:q=a.a
 s=1
 break
@@ -22784,7 +22786,7 @@ i.k(0,"paymentType","CARD")
 i.k(0,"paymentId",a0)
 i.v(0,A.a1F(j,q,l,k))
 s=2
-return A.e(A.atD(a1,j,l,i,e+"_"+m,k,a0),$async$a_n)
+return A.e(A.atD(a1,j,l,!0,i,e+"_"+m,k,a0),$async$a_n)
 case 2:g=a3
 s=g!=null?3:4
 break
@@ -22820,7 +22822,7 @@ k=f.h(0,"shippingNote")
 if(k==null)k=""
 g=A
 s=3
-return A.e(A.atC(m,l,e,b.a,b.b,b.e,q,p,b.c,"merch",b.d,"PORTONE_CARD",d,"card","CARD",n,j,i,o,a0,k,h,a1),$async$a_o)
+return A.e(A.atC(m,l,e,b.a,b.b,b.e,q,p,b.c,!0,"merch",b.d,"PORTONE_CARD",d,"card","CARD",n,j,i,o,a0,k,h,a1),$async$a_o)
 case 3:s=2
 return A.e(g.wZ(a3),$async$a_o)
 case 2:return A.q(null,r)}})
